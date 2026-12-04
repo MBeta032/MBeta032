@@ -95,8 +95,4 @@
   <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=MBeta032&layout=compact&langs_count=6&bg_color=101C38&title_color=E6EAF3&text_color=D3D9E8&border_color=2E4377&locale=es" alt="Lenguajes más usados" width="42%" />
 </div>
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MBeta032&bg_color=101C38&color=D3D9E8&line=9FB0D6&point=E6EAF3&area=true&area_color=20315C&hide_border=false&border_color=2E4377&custom_title=Contribuciones%20del%20%C3%BAltimo%20mes" alt="Gráfica de contribuciones" width="92%" />
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:20315C,100:101C38&height=110&section=footer" width="100%" alt="" />
