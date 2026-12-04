@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1430"/>
+      <stop offset="1" stop-color="#101C38"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9FB0D6" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#9FB0D6" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#9FB0D6" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1E2C52" stroke-width="1"/>
+    </pattern>
+    <path id="p1" d="M114 168 H165"/>
+    <path id="p2" d="M249 168 H300"/>
+    <path id="p3" d="M384 168 H435"/>
+    <style>
+      .fade { }
+      .d1 { animation-delay: 0.2s; } .d2 { animation-delay: 0.45s; } .d3 { animation-delay: 0.7s; } .d4 { animation-delay: 0.95s; } .d5 { animation-delay: 1.2s; }
+      @keyframes in { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+      .node { animation: pulse 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .n2 { animation-delay: 0.8s; } .n3 { animation-delay: 1.6s; } .n4 { animation-delay: 2.4s; }
+      @keyframes pulse { 0%, 100% { stroke: #2E4377; } 50% { stroke: #9FB0D6; } }
+      .wire { stroke-dasharray: 6 8; animation: flow 1.4s linear infinite; }
+      @keyframes flow { to { stroke-dashoffset: -28; } }
+      .cursor { animation: blink 1s steps(1) infinite; }
+      @keyframes blink { 50% { opacity: 0; } }
+      .scan { animation: scan 6s ease-in-out infinite; }
+      @keyframes scan { 0% { transform: translateX(-300px); } 100% { transform: translateX(1300px); } }
+      .glyph { fill: #24345E; font-family: Consolas, 'Courier New', monospace; font-size: 22px; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#bg)"/>
+  <rect width="1200" height="320" fill="url(#grid)" opacity="0.55"/>
+  <polygon points="1200,0 1200,320 960,320" fill="#20315C"/>
+  <rect class="scan" x="0" y="0" width="160" height="320" fill="url(#glow)" opacity="0.06"/>
+
+  <g class="glyph">
+    <text x="40" y="52">{ }</text><text x="150" y="44">&gt;_</text><text x="270" y="56">&lt;/&gt;</text>
+    <text x="410" y="46">SQL</text><text x="540" y="54">$ docker</text><text x="690" y="44">git</text>
+    <text x="60" y="292">200 OK</text><text x="230" y="284">yaml</text><text x="370" y="296">:8404</text>
+    <text x="520" y="286">assert</text><text x="660" y="296">#!/bin/bash</text>
+  </g>
+
+  <!-- flujo: analizar, automatizar, probar, documentar -->
+  <g class="fade d1">
+    <path class="wire" d="M114 168 H165" stroke="#4A5F95" stroke-width="2" fill="none"/>
+    <path class="wire" d="M249 168 H300" stroke="#4A5F95" stroke-width="2" fill="none"/>
+    <path class="wire" d="M384 168 H435" stroke="#4A5F95" stroke-width="2" fill="none"/>
+    <circle r="4" fill="#E6EAF3"><animateMotion dur="2.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle>
+    <circle r="4" fill="#E6EAF3"><animateMotion dur="2.4s" begin="0.8s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle>
+    <circle r="4" fill="#E6EAF3"><animateMotion dur="2.4s" begin="1.6s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  </g>
+  <g class="fade d2">
+    <rect class="node" x="30" y="128" width="84" height="80" rx="14" fill="#14224A" stroke="#2E4377" stroke-width="2"/>
+    <text x="72" y="166" text-anchor="middle" fill="#9FB0D6" font-size="26">⌕</text>
+    <text x="72" y="192" text-anchor="middle" fill="#D3D9E8" font-size="12">Analizar</text>
+    <rect class="node n2" x="165" y="128" width="84" height="80" rx="14" fill="#14224A" stroke="#2E4377" stroke-width="2"/>
+    <text x="207" y="166" text-anchor="middle" fill="#9FB0D6" font-size="22">⚙</text>
+    <text x="207" y="192" text-anchor="middle" fill="#D3D9E8" font-size="11">Automatizar</text>
+    <rect class="node n3" x="300" y="128" width="84" height="80" rx="14" fill="#14224A" stroke="#2E4377" stroke-width="2"/>
+    <text x="342" y="166" text-anchor="middle" fill="#9FB0D6" font-size="22">✓</text>
+    <text x="342" y="192" text-anchor="middle" fill="#D3D9E8" font-size="12">Probar</text>
+    <rect class="node n4" x="435" y="128" width="84" height="80" rx="14" fill="#14224A" stroke="#2E4377" stroke-width="2"/>
+    <text x="477" y="166" text-anchor="middle" fill="#9FB0D6" font-size="22">≡</text>
+    <text x="477" y="192" text-anchor="middle" fill="#D3D9E8" font-size="11">Documentar</text>
+  </g>
+
+  <!-- datos personales -->
+  <g text-anchor="end">
+    <text class="fade d1" x="1150" y="92" fill="#9FB0D6" font-size="17">github.com/MBeta032</text>
+    <text class="fade d2" x="1150" y="150" fill="#FFFFFF" font-size="46" font-weight="800" letter-spacing="1">MANUEL BETANCURT.</text>
+    <text class="fade d3" x="1150" y="186" fill="#E6EAF3" font-size="20" font-style="italic">Estudiante de Ingeniería Informática</text>
+    <text class="fade d4" x="1136" y="220" fill="#9FB0D6" font-size="16" letter-spacing="1.5">PROCESOS · AUTOMATIZACIÓN · INFRAESTRUCTURA</text>
+    <rect class="fade d4 cursor" x="1142" y="206" width="8" height="17" fill="#9FB0D6"/>
+    <text class="fade d5" x="1150" y="258" fill="#D3D9E8" font-size="15">manueljosebp@gmail.com  ·  Cali, Colombia</text>
+  </g>
+</svg>

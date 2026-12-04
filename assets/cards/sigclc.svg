@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="210" viewBox="0 0 480 210" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FB0D6"><animate attributeName="stop-color" values="#9FB0D6;#4A5F95;#9FB0D6" dur="4s" begin="1.6s" repeatCount="indefinite"/></stop>
+      <stop offset="1" stop-color="#20315C"/>
+    </linearGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101C38"/><stop offset="1" stop-color="#0B1430"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="478" height="208" rx="14" fill="url(#bg)" stroke="#2E4377" stroke-width="1.5"/>
+  <rect x="1" y="14" width="5" height="182" rx="2.5" fill="url(#bar)"/>
+  <polygon points="479,130 479,195 420,209 465,209" fill="#20315C" opacity="0.0"/>
+  <text x="28" y="44" fill="#FFFFFF" font-size="19" font-weight="700">SIGCLC</text>
+  <circle cx="450" cy="38" r="5" fill="#9FB0D6"><animate attributeName="opacity" values="1;0.25;1" dur="2s" begin="1.6s" repeatCount="indefinite"/></circle>
+  <text x="28" y="66" fill="#9FB0D6" font-size="13" font-style="italic">Club de lectura comunitario · 2025</text>
+  <text x="28" y="98" fill="#C9D1E3" font-size="14">Backend REST para un club de lectura: libros, reuniones,</text><text x="28" y="118" fill="#C9D1E3" font-size="14">reseñas, retos y foros.</text>
+  <text x="28" y="152" fill="#E6EAF3" font-size="13" font-weight="600">Reuniones y reseñas · 44 de 61 commits</text>
+  <rect x="28" y="166" width="49" height="24" rx="12" fill="#1A2A55" stroke="#2E4377"/><text x="52.5" y="182" text-anchor="middle" fill="#D3D9E8" font-size="12">Java</text><rect x="85" y="166" width="101" height="24" rx="12" fill="#1A2A55" stroke="#2E4377"/><text x="135.5" y="182" text-anchor="middle" fill="#D3D9E8" font-size="12">Spring Boot</text><rect x="194" y="166" width="71" height="24" rx="12" fill="#1A2A55" stroke="#2E4377"/><text x="229.5" y="182" text-anchor="middle" fill="#D3D9E8" font-size="12">MongoDB</text>
+</svg>
